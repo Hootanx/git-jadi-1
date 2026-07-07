@@ -1,2 +1,3 @@
 remote repository demo project
 initial version
+This line was added remotely.
